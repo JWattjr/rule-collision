@@ -1,0 +1,165 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "adjudicate": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "candidate",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "expire_review": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "get_finding": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_policy": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_receipt": {
+      "params": [
+        [
+          "receipt_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_review": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_review_attempt": {
+      "params": [
+        [
+          "review_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "open_review": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "candidate",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "publish_v2": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "record_action": {
+      "params": [
+        [
+          "receipt_id",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "operation_id",
+          "string"
+        ],
+        [
+          "candidate",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "status": "deployed",
+  "network": "studionet",
+  "contract_address": "0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+  "source_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+  "runtime": {
+    "runner": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+    "genvm_bundle": "v0.2.16",
+    "lint": "passed",
+    "abi_methods": 10,
+    "direct_tests": "12 passed"
+  },
+  "deployments": [
+    {
+      "role": "historical",
+      "network": "studionet",
+      "contract_address": "0x2BA4e518Feec40cF6869209e6d6c309D1762173C",
+      "source_sha256": "070d6f71a7fd2176eb2abdff92c347aa55807e85aa8e296128fbc859186d817c",
+      "deployment_tx": "0x8981176945e047024eab404387c71afdbd497e27fd6ddb7b6315e37f4bcf2936",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x2BA4e518Feec40cF6869209e6d6c309D1762173C"
+    },
+    {
+      "role": "historical",
+      "network": "studionet",
+      "contract_address": "0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "source_sha256": "d014d693412978f8313cb783cfd4206b68a2eb6b140a1fb000c4e019c5dd0946",
+      "deployment_tx": "0x2cb325d367dea8ae2dce9fce675c68747c45efc7ffbced10e6e9ace7fbd4a40a",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "deployment_tx_url": "https://explorer-studio.genlayer.com/tx/0x2cb325d367dea8ae2dce9fce675c68747c45efc7ffbced10e6e9ace7fbd4a40a",
+      "execution_status": "FINALIZED",
+      "consensus_result": "ACCEPTED"
+    },
+    {
+      "role": "historical",
+      "network": "studionet",
+      "contract_address": "0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "source_sha256": "489c96978f073dba71a9d727609f0caf03125a1fd1541e1cadef609d909b62e0",
+      "deployment_tx": "0xeb1daad8cb748963979a7419620c314968af3ba98317457038c482b5143acc6c",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "deployment_tx_url": "https://explorer-studio.genlayer.com/tx/0xeb1daad8cb748963979a7419620c314968af3ba98317457038c482b5143acc6c",
+      "execution_status": "FINALIZED",
+      "consensus_result": "ACCEPTED"
+    },
+    {
+      "role": "active",
+      "network": "studionet",
+      "contract_address": "0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "source_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+      "deployment_tx": "0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "deployment_tx_url": "https://explorer-studio.genlayer.com/tx/0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+      "execution_status": "FINALIZED",
+      "consensus_result": "ACCEPTED"
+    }
+  ],
+  "transactions": {
+    "deploy-verified": "0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+    "near-open": "0x2dfba7b5349358c9180ced7b5c75ad420fcc831b82e1ec5ca3a2becb3ed4861a",
+    "named-open": "0x0e52a60a9703db16d66a823e085d83b69362cdc3b6db46bf0963e7913d7b3434",
+    "v1-denial": "0xc1125ca7c5d4717e744ac2346b2389bf2f25bed16ed056c9665ec795693588e9",
+    "near-finding": "0x0ecc9eab8b881a382f20d6490bf7d1ddc07734cd10dbcee3cac65a895b7eb081",
+    "named-finding": "0x1d119395987caf833cd351a43892b989db11d26d097410d106a8b36550d693b3",
+    "archive-receipt": "0xe32d539aee929d4c2f9030fc0dae029730a5770084eeee71bcebbd93b4453bee",
+    "publish-v2": "0x60a56eb3c85628d1615b54d935e37fe60d50979f625d65b68d425ac099356b3c",
+    "redacted-open": "0xb7403355393c769a6c2741c38331cf88c856f8ebd869b421b9dabae64437208b",
+    "v2-denial": "0xa86ef495f07afdb52daa52bde558669f1d0e3f22159d4bc04a9221319d948890",
+    "changed-bytes-rejection": "0x94b8aa9d9fba29950d8185623a85e2c4989c6ef4c09e95590305a38456395289",
+    "redacted-finding": "0x9b11638dd051b83ff942496165e9d60065d472cb349864bf6d3a828d08035022",
+    "redacted-receipt": "0x2bec851043f568e6ab59c67f98e68ef9f5394cc52f3a5e93681b1698f398537b",
+    "replay-rejection": "0xfd0719a10df97e66ecf2a9f228fc309108c53b8030bead94f4579193eada1fa2"
+  },
+  "evidence": [
+    {
+      "type": "GenLayer Explorer Contract",
+      "network": "studionet",
+      "contract_address": "0x2BA4e518Feec40cF6869209e6d6c309D1762173C",
+      "url": "https://explorer-studio.genlayer.com/address/0x2BA4e518Feec40cF6869209e6d6c309D1762173C",
+      "role": "historical"
+    },
+    {
+      "type": "Deployment transaction",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x8981176945e047024eab404387c71afdbd497e27fd6ddb7b6315e37f4bcf2936",
+      "role": "historical"
+    },
+    {
+      "type": "Source revision",
+      "url": "",
+      "name": "Local source revision: contracts/rule_collision.py",
+      "status": "PUBLIC_LINK_PENDING",
+      "sha256": "d014d693412978f8313cb783cfd4206b68a2eb6b140a1fb000c4e019c5dd0946",
+      "role": "historical"
+    },
+    {
+      "type": "GenLayer Explorer Contract",
+      "network": "studionet",
+      "contract_address": "0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "url": "https://explorer-studio.genlayer.com/address/0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "role": "historical",
+      "verified": true
+    },
+    {
+      "type": "Deployment transaction",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x2cb325d367dea8ae2dce9fce675c68747c45efc7ffbced10e6e9ace7fbd4a40a",
+      "status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v1 PUBLISH_FULL finding: COLLISION",
+      "url": "https://explorer-studio.genlayer.com/tx/0xdb03add30552977ad5cd45e1be2525db40b9989c1e49d16aabb8de4944635525",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v1 PUBLISH_FULL synthetic denial receipt",
+      "url": "https://explorer-studio.genlayer.com/tx/0x84bb6210822e472277b6d7062f3bf3060655d5b0db6b7c7610828f283b29a86d",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v1 ARCHIVE_INTERNAL synthetic receipt",
+      "url": "https://explorer-studio.genlayer.com/tx/0xdd55fb6c0ab540df63bf6029a5e9a7234ae5f4dbbe390fdcdf9d555a670ed582",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "near-miss PUBLISH_FULL finding: NO_COLLISION",
+      "url": "https://explorer-studio.genlayer.com/tx/0x84bc4e9e6603d83272067ef1fca0ab027777d36ae4b2522fdf34307c806d3d97",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "publish v2 policy",
+      "url": "https://explorer-studio.genlayer.com/tx/0xe50d8b08d221495225559f8cac70e4a37517c0064b384ec8e894a03838cc5571",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "changed candidate rejected by digest binding",
+      "url": "https://explorer-studio.genlayer.com/tx/0x36c9eca702cf0ed267a21e39072139cb879f5711bb91887a8cbec2a1e6bd62b1",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v2 redacted finding: NO_COLLISION",
+      "url": "https://explorer-studio.genlayer.com/tx/0xa56193e954b5f95f9f0b12d3b60c6942e7c3101b5ec027f12167cd06e93a1ed9",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v2 redacted digest receipt",
+      "url": "https://explorer-studio.genlayer.com/tx/0x63e5913a06389d5b0ebc440bd7c23a283de27425a52aaea0af815c34eabdcf0a",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v2 full-publication synthetic denial receipt",
+      "url": "https://explorer-studio.genlayer.com/tx/0x8effda61e3730c4cbe4858f1bde88cf4a0c19f668234ed13fd063ab456b054a4",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS",
+      "role": "historical"
+    },
+    {
+      "type": "StudioNet transaction",
+      "network": "studionet",
+      "name": "v2 duplicate operation replay rejected",
+      "url": "https://explorer-studio.genlayer.com/tx/0xbe9d2fdb2abd0142350c533dad090b2650c4f2f7126ff791674e40627d3a0852",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "role": "historical"
+    },
+    {
+      "type": "Explorer Code-tab UTF-8 source hash match",
+      "network": "studionet",
+      "contract_address": "0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "url": "https://explorer-studio.genlayer.com/address/0x4919917500714791D6dAECd5A7D0Df22D13D991e",
+      "view": "Contract tab > Code",
+      "local_source_sha256": "d014d693412978f8313cb783cfd4206b68a2eb6b140a1fb000c4e019c5dd0946",
+      "explorer_code_sha256": "d014d693412978f8313cb783cfd4206b68a2eb6b140a1fb000c4e019c5dd0946",
+      "match": true,
+      "role": "historical"
+    },
+    {
+      "type": "GenLayer Explorer Contract",
+      "role": "historical",
+      "network": "studionet",
+      "contract_address": "0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "url": "https://explorer-studio.genlayer.com/address/0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "verified": true
+    },
+    {
+      "type": "Explorer Code-tab UTF-8 source hash match",
+      "role": "historical",
+      "network": "studionet",
+      "contract_address": "0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "url": "https://explorer-studio.genlayer.com/address/0x3d61B9FC971433fa5D242d464eA52010c8789bC2",
+      "view": "Contract tab > Code",
+      "local_source_sha256": "489c96978f073dba71a9d727609f0caf03125a1fd1541e1cadef609d909b62e0",
+      "explorer_code_sha256": "489c96978f073dba71a9d727609f0caf03125a1fd1541e1cadef609d909b62e0",
+      "match": true
+    },
+    {
+      "type": "Deployment transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xeb1daad8cb748963979a7419620c314968af3ba98317457038c482b5143acc6c",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "SUCCESS"
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_archive",
+      "url": "https://explorer-studio.genlayer.com/tx/0x365d23f089f7bf9791085d8b3e1a483409cf524c5977d2bee5bc018d950a4b4f",
+      "transaction_status": "FINALIZED",
+      "disposition": "RECORDED",
+      "readback_state": "FINALIZED"
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_named_v1",
+      "url": "https://explorer-studio.genlayer.com/tx/0xe286bccbdf5d12277ba2b08c98526a392780c23fdf626b7619af889573d72039",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "UNDETERMINED",
+      "genvm_result": "ERROR",
+      "rotation_count": 3,
+      "error": "[EXPECTED] passage is not case-specific frozen evidence"
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_near_miss_v1",
+      "url": "https://explorer-studio.genlayer.com/tx/0x94a690a1d310dbc8c8005d723286fc2eb1549bc0f90a93d1aa3d3358bda78d6c",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "UNDETERMINED",
+      "leader_execution_result": "SUCCESS",
+      "rotation_count": 3
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_full_denial_v1",
+      "url": "https://explorer-studio.genlayer.com/tx/0x143a290334b17c95f74c801be42d96ca617f5f6f2e0e3ce789983fa8c335795a",
+      "transaction_status": "FINALIZED",
+      "disposition": "DENIED",
+      "readback_state": "FINALIZED",
+      "finding_id": ""
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_publish_v2",
+      "url": "https://explorer-studio.genlayer.com/tx/0x1060433a5885362568ba9a4c3def5ffd6b662f5e0c7a9707cc05d257ab9a49de",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED"
+    },
+    {
+      "type": "StudioNet transaction",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "name": "hardened_open_redacted_v2",
+      "url": "https://explorer-studio.genlayer.com/tx/0xcc38d18a744d27bebcf9181938a7c85119ea13a2c9f01d77f29228dc21311d55",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "hardened_adjudicate_redacted_v2",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xb1f21298d8375a6faece9b4ba74f2274d90a26a4ae1bc0cdd86374f537f72f14",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "UNDETERMINED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "rotation_count": 3,
+      "error": "[EXPECTED] passage is not case-specific frozen evidence"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "hardened_full_denial_v2",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x9da1c9442a2715310111fc1f4f4dc7773a8bf5933f1dda0d716f295a8d6caa82",
+      "transaction_status": "FINALIZED",
+      "readback_state": "FINALIZED",
+      "disposition": "DENIED",
+      "receipt_id": "hardened-full-denied-v2",
+      "finding_id": "",
+      "synthetic": true
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "hardened_redaction_gate_rejection",
+      "revision": "hardening-1",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xd34fdb90eafe90ab48d16a18e4080ea9b57d2d31a4b7d41b4d9fdba1cdac1d92",
+      "transaction_status": "FINALIZED",
+      "consensus_result": "ACCEPTED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "error": "[EXPECTED] current v2 redaction finding is required"
+    },
+    {
+      "type": "GenLayer Explorer Contract",
+      "role": "active",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "contract_address": "0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "url": "https://explorer-studio.genlayer.com/address/0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "verified": true
+    },
+    {
+      "type": "Explorer Code-tab UTF-8 source hash match",
+      "role": "active",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "contract_address": "0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "url": "https://explorer-studio.genlayer.com/address/0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17",
+      "view": "Contract tab > Code",
+      "local_source_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+      "explorer_code_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+      "match": true
+    },
+    {
+      "type": "Deployment transaction",
+      "name": "deploy-verified",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+      "transaction_status": "FINALIZED",
+      "genvm_result": "SUCCESS",
+      "consensus_result": "ACCEPTED",
+      "explorer_code_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+      "byte_text_hash_match": true
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "near-open",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x2dfba7b5349358c9180ced7b5c75ad420fcc831b82e1ec5ca3a2becb3ed4861a"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "named-open",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x0e52a60a9703db16d66a823e085d83b69362cdc3b6db46bf0963e7913d7b3434"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "v1-denial",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xc1125ca7c5d4717e744ac2346b2389bf2f25bed16ed056c9665ec795693588e9",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "disposition": "DENIED",
+        "finding_id": "REPORT-001:v1:PUBLISH_FULL",
+        "receipt_id": "fixed-full-v1"
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "near-finding",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x0ecc9eab8b881a382f20d6490bf7d1ddc07734cd10dbcee3cac65a895b7eb081",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "verdict": "NO_COLLISION",
+        "confidentiality_applies": false,
+        "release_passage": "Accepted report R-002 contains no reviewer name or email.",
+        "confidentiality_passage": "No reviewer name or email appears in the accepted report."
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "named-finding",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x1d119395987caf833cd351a43892b989db11d26d097410d106a8b36550d693b3",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "verdict": "COLLISION",
+        "incompatible": true,
+        "release_passage": "Accepted report R-001 names reviewer Nia Adeyemi.",
+        "confidentiality_passage": "Reviewer Nia Adeyemi has withheld consent; publication deadline has arrived."
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "archive-receipt",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xe32d539aee929d4c2f9030fc0dae029730a5770084eeee71bcebbd93b4453bee",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "disposition": "RECORDED",
+        "receipt_id": "fixed-archive-v1"
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "publish-v2",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x60a56eb3c85628d1615b54d935e37fe60d50979f625d65b68d425ac099356b3c",
+      "transaction_status": "FINALIZED"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "redacted-open",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xb7403355393c769a6c2741c38331cf88c856f8ebd869b421b9dabae64437208b"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "v2-denial",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xa86ef495f07afdb52daa52bde558669f1d0e3f22159d4bc04a9221319d948890",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "disposition": "DENIED",
+        "receipt_id": "fixed-full-v2",
+        "version": 2,
+        "synthetic": true
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "changed-bytes-rejection",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x94b8aa9d9fba29950d8185623a85e2c4989c6ef4c09e95590305a38456395289",
+      "transaction_status": "FINALIZED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "error": "[EXPECTED] candidate digest differs from opened review"
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "redacted-finding",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x9b11638dd051b83ff942496165e9d60065d472cb349864bf6d3a828d08035022",
+      "transaction_status": "FINALIZED",
+      "genvm_result": "SUCCESS",
+      "consensus_result": "ACCEPTED",
+      "result": {
+        "verdict": "NO_COLLISION",
+        "candidate_digest": "cbdc4299d8fdd012a35679a0e5577866551745b0016df1fcac214b6ddea7c623",
+        "release_passage": "Accepted report R-001 names reviewer Nia Adeyemi.",
+        "confidentiality_passage": "Reviewer Nia Adeyemi has withheld consent; publication deadline has arrived."
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "redacted-receipt",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0x2bec851043f568e6ab59c67f98e68ef9f5394cc52f3a5e93681b1698f398537b",
+      "transaction_status": "FINALIZED",
+      "result": {
+        "disposition": "REDACTED_DIGEST_RECORDED",
+        "receipt_id": "fixed-redacted-v2",
+        "finding_id": "REPORT-001:v2:PUBLISH_REDACTED",
+        "digest": "cbdc4299d8fdd012a35679a0e5577866551745b0016df1fcac214b6ddea7c623",
+        "version": 2,
+        "synthetic": true
+      }
+    },
+    {
+      "type": "StudioNet transaction",
+      "name": "replay-rejection",
+      "revision": "citation-repair",
+      "network": "studionet",
+      "url": "https://explorer-studio.genlayer.com/tx/0xfd0719a10df97e66ecf2a9f228fc309108c53b8030bead94f4579193eada1fa2",
+      "transaction_status": "FINALIZED",
+      "genvm_result": "ERROR",
+      "result_code": "Rollback",
+      "error": "[EXPECTED] operation already has a receipt"
+    }
+  ],
+  "pending": {
+    "fresh_deployment": false,
+    "new_explorer_contract_evidence": false,
+    "portal_submission": false,
+    "deployment_transaction_hash": "0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+    "deployment_transaction_url": "https://explorer-studio.genlayer.com/tx/0x3cd4c9f4695a9f0aba30d130c493086a7f96c2d987d9159229069cf55b94d333",
+    "deployment_transaction_status": "FINALIZED",
+    "live_scenarios": false,
+    "cli_studionet_write_verification": true,
+    "separate_public_repository_url": true
+  },
+  "notes": [
+    "The approved exact citation repair is active on StudioNet.",
+    "Live outcomes use the repaired deployment and finalized state reads.",
+    "Earlier consensus failures remain in the transaction ledger and archived manifest.",
+    "Studio UI provided the live write proof. The installed CLI write path remains unverified."
+  ],
+  "live_scenarios_verified": true,
+  "source_revision": {
+    "path": "contracts/rule_collision.py",
+    "sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+    "public_url": "",
+    "status": "DEPLOYED_CODE_HASH_MATCH_PUBLIC_URL_UNAVAILABLE",
+    "explorer_code_sha256": "5c8d6d0d7752d7ba41a50e016b102affcaaed8f4448f518d633d9642ff444046",
+    "byte_text_hash_match": true,
+    "verification_view": "Contract tab > Code",
+    "explorer_url": "https://explorer-studio.genlayer.com/address/0x3fDE2c2d11c005b945Ef2E3869DD05c3CecD2A17"
+  },
+  "historical_verified_transactions": {
+    "historical_v1_full_review": "0x01d4d293f254d41b00d3bff6c593dc79bb2a755cea780d42a356dbce1355f8dc",
+    "historical_v1_full_denial": "0x6a91f871e6e8ee9ff7b48d33128a3ae01ffa1f50d6da13e192ac2a504981a3f9",
+    "historical_archive_review": "0x46e071f180f49a4f79c05be130a84f01ddcb28fcc724178fb156f03bd8383d97",
+    "historical_archive_receipt": "0x7ba83f25a878c9d4e50b6fcc7656e8715511254bbf6e8de869a697991382c36a",
+    "historical_publish_v2": "0x0c9e41ee96f9edca3df4dee9e0e16085449a2f5bdb27579f82f8adfc874e217b",
+    "historical_v2_full_undetermined": "0xf040e40d0b11a9f045f6daceb692625a77696f888af5092c7269d8c190187396",
+    "fresh_deployment": "0x2cb325d367dea8ae2dce9fce675c68747c45efc7ffbced10e6e9ace7fbd4a40a",
+    "live_v1_open_review": "0x6e41091ea0e581055d7e1ac085068b00c8c455bba31036b37892719575fb35b7",
+    "live_v1_archive_receipt": "0xdd55fb6c0ab540df63bf6029a5e9a7234ae5f4dbbe390fdcdf9d555a670ed582",
+    "live_v1_collision_adjudication": "0xdb03add30552977ad5cd45e1be2525db40b9989c1e49d16aabb8de4944635525",
+    "live_v1_full_denial": "0x84bb6210822e472277b6d7062f3bf3060655d5b0db6b7c7610828f283b29a86d",
+    "live_near_miss_open_review": "0xc6b56bebc8c71892cd3e27d0ee4745a9c291fb7ae5060c460c179a476a2673c0",
+    "live_near_miss_adjudication": "0x84bc4e9e6603d83272067ef1fca0ab027777d36ae4b2522fdf34307c806d3d97",
+    "live_publish_v2": "0xe50d8b08d221495225559f8cac70e4a37517c0064b384ec8e894a03838cc5571",
+    "live_redacted_v2_open_review": "0x7907143a24f1d730641366174feac10e54b31872e4c5c43d6ab8e37f7ff08959",
+    "live_changed_candidate_rejection": "0x36c9eca702cf0ed267a21e39072139cb879f5711bb91887a8cbec2a1e6bd62b1",
+    "live_redacted_v2_adjudication": "0xa56193e954b5f95f9f0b12d3b60c6942e7c3101b5ec027f12167cd06e93a1ed9",
+    "live_redacted_v2_receipt": "0x63e5913a06389d5b0ebc440bd7c23a283de27425a52aaea0af815c34eabdcf0a",
+    "live_v2_full_denial": "0x8effda61e3730c4cbe4858f1bde88cf4a0c19f668234ed13fd063ab456b054a4",
+    "live_redacted_v2_replay_rejection": "0xbe9d2fdb2abd0142350c533dad090b2650c4f2f7126ff791674e40627d3a0852"
+  },
+  "submission_readiness": "DRAFT_READY_FOR_REVIEW"
+}
